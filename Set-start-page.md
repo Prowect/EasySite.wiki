@@ -1,0 +1,1 @@
+The script could use every page as home / start page. You basically have to set the path of a page to `/`. 
